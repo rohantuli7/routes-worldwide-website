@@ -33,23 +33,23 @@ const About = () => {
   const objectives = [
     {
       icon: Target,
-      title: 'Transform Infrastructure',
-      description: 'Revolutionize how infrastructure is designed, built, and maintained worldwide.',
+      title: 'Secure Global Tie-ups',
+      description: 'Forge strategic partnerships with international technology leaders and innovators.',
     },
     {
       icon: TrendingUp,
-      title: 'Drive Innovation',
-      description: 'Lead the industry with cutting-edge technologies and forward-thinking solutions.',
+      title: 'Bring Innovation to India',
+      description: 'Identify and implement cutting-edge infrastructure solutions across Indian cities.',
     },
     {
       icon: Globe2,
-      title: 'Global Impact',
-      description: 'Create lasting positive change in communities across the world.',
+      title: 'Bridge International & Local',
+      description: 'Connect world-class global expertise with Indian execution capabilities.',
     },
     {
       icon: Award,
       title: 'Deliver Excellence',
-      description: 'Set new standards for quality, reliability, and project success.',
+      description: 'Set new standards for quality and reliability in every project we implement.',
     },
   ]
 
@@ -72,11 +72,11 @@ const About = () => {
               <span className="text-rust-700 font-semibold text-sm tracking-wide uppercase">About Us</span>
             </div>
             <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-slate-900 mb-6">
-              Infrastructure Excellence,{' '}
-              <span className="text-rust-600">Globally Delivered</span>
+              Global Partnerships,{' '}
+              <span className="text-rust-600">Indian Excellence</span>
             </h2>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-              Routes Worldwide pioneers the future of international infrastructure through innovative technology and sustainable solutions.
+              Routes Worldwide bridges international innovation with Indian implementation, forging strategic tie-ups with global technology leaders to transform infrastructure across India.
             </p>
           </motion.div>
 
@@ -168,13 +168,13 @@ const About = () => {
             </h3>
             <div className="max-w-4xl mx-auto space-y-4 text-slate-600 leading-relaxed text-lg">
               <p>
-                Routes Worldwide is dedicated to revolutionizing global infrastructure through innovative international collaborations. We bring cutting-edge concepts from around the world and adapt them to create sustainable, technology-driven solutions.
+                Routes Worldwide specializes in bringing world-class infrastructure innovations to India through strategic international partnerships. We identify breakthrough technologies from global leaders and create tie-ups to implement them across Indian cities and communities.
               </p>
               <p>
-                Our expertise lies in identifying breakthrough technologies and infrastructure concepts, then partnering with governments, organizations, and innovators to implement them successfully across diverse markets and environments.
+                Our unique expertise lies in bridging international innovation with local implementation. We scout cutting-edge infrastructure concepts worldwide, forge partnerships with their creators, and adapt these solutions for successful deployment throughout India.
               </p>
               <p>
-                From solar-powered smart city solutions to innovative transportation infrastructure, we're committed to creating a more connected, sustainable, and technologically advanced world for generations to come.
+                From Hungary's musical road technology to advanced solar-powered smart infrastructure, we're committed to transforming India's urban landscape by bringing the world's best innovations home.
               </p>
             </div>
           </motion.div>

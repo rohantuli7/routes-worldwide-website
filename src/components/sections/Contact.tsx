@@ -53,7 +53,7 @@ const Contact = () => {
               <span className="text-rust-600">Connect</span>
             </h2>
             <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-              Ready to discuss your next big infrastructure project? We'd love to hear from you.
+              Ready to bring international innovation to your city? Let's discuss strategic partnerships and cutting-edge infrastructure solutions for India.
             </p>
           </motion.div>
 
@@ -71,7 +71,7 @@ const Contact = () => {
                   Get in Touch
                 </h3>
                 <p className="text-slate-600 mb-8 leading-relaxed">
-                  Reach out to us for project inquiries, partnerships, or any questions about our innovative infrastructure solutions.
+                  Connect with us to explore international tie-ups, discuss project implementation, or learn how we can bring global infrastructure innovations to your region.
                 </p>
 
                 <div className="space-y-4">
@@ -140,26 +140,26 @@ const Contact = () => {
                     Start Your Next Project
                   </h3>
                   <p className="text-slate-300 mb-8 leading-relaxed text-lg">
-                    Whether you're looking to implement cutting-edge infrastructure, explore international partnerships, or bring innovative solutions to your community, Routes Worldwide is here to help.
+                    Looking to bring world-class infrastructure to your city? We specialize in securing international tie-ups and implementing proven global innovations across India.
                   </p>
                   <ul className="space-y-4 mb-10">
                     <li className="flex items-start gap-3">
                       <div className="w-6 h-6 bg-rust-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                         <div className="w-2 h-2 bg-rust-400 rounded-full" />
                       </div>
-                      <span className="text-slate-200">Expert consultation and project planning</span>
+                      <span className="text-slate-200">Strategic international partnerships and tie-ups</span>
                     </li>
                     <li className="flex items-start gap-3">
                       <div className="w-6 h-6 bg-rust-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                         <div className="w-2 h-2 bg-rust-400 rounded-full" />
                       </div>
-                      <span className="text-slate-200">Access to international technology partners</span>
+                      <span className="text-slate-200">Direct access to global technology leaders</span>
                     </li>
                     <li className="flex items-start gap-3">
                       <div className="w-6 h-6 bg-rust-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                         <div className="w-2 h-2 bg-rust-400 rounded-full" />
                       </div>
-                      <span className="text-slate-200">Sustainable and innovative solutions</span>
+                      <span className="text-slate-200">End-to-end implementation across India</span>
                     </li>
                   </ul>
                   <Button

@@ -56,7 +56,7 @@ const Hero = () => {
           >
             <div className="inline-flex items-center gap-2 bg-rust-500/10 border border-rust-500/20 text-rust-700 px-5 py-2.5 rounded-full text-sm font-medium backdrop-blur-sm">
               <Route size={16} />
-              <span>Global Infrastructure Innovation</span>
+              <span>Bringing Global Innovation to India</span>
             </div>
           </motion.div>
 
@@ -81,7 +81,7 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-base sm:text-lg md:text-xl text-slate-600 mb-12 max-w-3xl mx-auto text-center leading-relaxed px-4"
           >
-            Pioneering international infrastructure projects with cutting-edge technology and sustainable solutions. Connecting communities, transforming landscapes, building tomorrow.
+            Forging strategic international partnerships to bring world-class infrastructure innovations to India. We connect global technology leaders with Indian implementation, transforming cities and communities nationwide.
           </motion.p>
 
           {/* CTA Buttons */}

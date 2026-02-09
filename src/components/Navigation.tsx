@@ -77,7 +77,7 @@ const Navigation = () => {
             className="md:hidden text-slate-700 hover:text-rust-600 p-2 rounded-lg hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-rust-500"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
-            aria-expanded={String(isMobileMenuOpen)}
+            aria-expanded={isMobileMenuOpen}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>

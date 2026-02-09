@@ -17,9 +17,20 @@ const Dialog = ({ children, open, onOpenChange }: { children: React.ReactNode; o
   )
 }
 
-const DialogTrigger = ({ children }: { children: React.ReactNode }) => {
+const DialogTrigger = ({ children, asChild }: { children: React.ReactNode; asChild?: boolean }) => {
   const context = React.useContext(DialogContext)
   if (!context) throw new Error("DialogTrigger must be used within Dialog")
+
+  if (asChild && React.isValidElement(children)) {
+    const child = children as React.ReactElement<any>
+    return React.cloneElement(child, {
+      ...child.props,
+      onClick: (e: React.MouseEvent) => {
+        child.props.onClick?.(e)
+        context.onOpenChange(true)
+      }
+    })
+  }
 
   return (
     <div onClick={() => context.onOpenChange(true)}>
