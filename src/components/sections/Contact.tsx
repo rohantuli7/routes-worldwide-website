@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion'
 import { useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { Link } from 'react-router-dom'
 import { Mail, Phone, MapPin, Clock, Building2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
@@ -13,19 +12,19 @@ const Contact = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'info@routesworldwide.com',
-      href: 'mailto:info@routesworldwide.com',
+      value: 'samruddhi@routesworldwide.com',
+      href: 'mailto:samruddhi@routesworldwide.com',
     },
     {
       icon: Phone,
       label: 'Phone',
-      value: '+91 (0) 123-456-7890',
-      href: 'tel:+910123456790',
+      value: '+91 9152229034',
+      href: 'tel:+91 9152229034',
     },
     {
       icon: MapPin,
       label: 'Location',
-      value: 'Mumbai, India',
+      value: 'Moongipa Arcade, Andheri West, Mumbai-400053',
       href: '#',
     },
   ]
@@ -165,7 +164,7 @@ const Contact = () => {
                   <Button
                     size="lg"
                     className="bg-rust-600 hover:bg-rust-700 text-white border-0 w-full sm:w-auto px-8 py-6 text-base font-semibold hover:shadow-xl transition-all"
-                    onClick={() => window.location.href = 'mailto:info@routesworldwide.com'}
+                    onClick={() => window.location.href = 'mailto:samruddhi@routesworldwide.com'}
                   >
                     Send Us a Message
                   </Button>
@@ -180,24 +179,8 @@ const Contact = () => {
       <div className="border-t-2 border-slate-200 mt-16">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="max-w-7xl mx-auto">
-            <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-              <div className="text-slate-600 text-sm text-center md:text-left">
-                © {new Date().getFullYear()} Routes Worldwide. All rights reserved.
-              </div>
-              <div className="flex gap-6 text-sm">
-                <Link
-                  to="/privacy-policy"
-                  className="text-slate-600 hover:text-rust-600 transition-colors font-medium"
-                >
-                  Privacy Policy
-                </Link>
-                <Link
-                  to="/terms-of-service"
-                  className="text-slate-600 hover:text-rust-600 transition-colors font-medium"
-                >
-                  Terms of Service
-                </Link>
-              </div>
+            <div className="text-slate-600 text-sm text-center">
+              © {new Date().getFullYear()} Routes Worldwide. All rights reserved.
             </div>
           </div>
         </div>

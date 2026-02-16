@@ -53,9 +53,6 @@ src/
 │   │   └── dialog.tsx
 │   ├── Navigation.tsx     # Sticky nav with smooth scroll
 │   └── ProjectCard.tsx    # Reusable project card with dialog
-├── pages/                 # Full-page route components
-│   ├── PrivacyPolicy.tsx  # Legal page with Indian law compliance
-│   └── TermsOfService.tsx # Legal page with Indian law compliance
 ├── lib/
 │   └── utils.ts           # Utility functions (cn for className merging)
 ├── App.tsx                # Route configuration
@@ -80,16 +77,8 @@ src/
 
 ## Routing Architecture
 
-The app uses React Router with a hybrid approach:
+The app uses React Router:
 - **Home route (`/`)**: Single-page app with all main sections (Hero, About, Projects, Contact) rendered in sequence. Navigation uses smooth scroll to section IDs.
-- **Legal routes**: Separate full-page components:
-  - `/privacy-policy` → PrivacyPolicy.tsx
-  - `/terms-of-service` → TermsOfService.tsx
-
-Both legal pages include:
-- Back-to-home navigation using React Router `<Link>`
-- Full compliance with Indian laws (IT Act 2000, Companies Act 2013, etc.)
-- Styled consistently with main site design system
 
 ## Component Patterns
 
@@ -121,15 +110,6 @@ All main sections follow this pattern:
 - Each project has: title, subtitle, description, features array, icon, gradient, and highlights array
 - Highlights are qualitative project facts (NOT quantitative stats like investment/timeline)
 
-## Legal Compliance Requirements
-
-When working with legal pages or company information:
-- Company is Mumbai-based, governed by Indian laws
-- Legal compliance must reference: IT Act 2000, IT Rules 2011, Companies Act 2013, Arbitration Act 1996, GST laws
-- Jurisdiction: Mumbai, Maharashtra courts
-- All legal content must be professionally written, not placeholder text
-- Contact emails: info@routesworldwide.com (general), legal@routesworldwide.com (legal), privacy@routesworldwide.com (privacy)
-- Phone: +91 (0) 123-456-7890
 
 ## Responsive Design
 
@@ -148,6 +128,5 @@ All components must be fully responsive across phone, tablet, and desktop.
 - Use qualitative "highlights" for projects, not quantitative stats
 - Maintain professional, clean aesthetic - avoid "rainbow" or overly colorful designs
 - All navigation uses smooth scrolling (`behavior: 'smooth'`)
-- Legal pages must be React components with routing, NOT standalone HTML files
 - Always use `<Link>` from react-router-dom for internal navigation, not `<a href>`
 - **Never include "Co-Authored-By" or any AI attribution in commits, code comments, or documentation**
